@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mundo Musical</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background: url('https://via.placeholder.com/1920x1080/ffccff') repeat; font-family: Verdana; color: #000; }
+        img:hover { transform: scale(1.05); transition: transform 0.3s; }
+        .nav-menu a:hover { color: #ff33aa; }
+    </style>
+</head>
+
+<body class="text-black">
+<ul class="nav-menu flex justify-center bg-pink-200 py-2 px-4 list-none m-0">
+    <li class="mx-4"><a href="#biografia" class="nav-link text-pink-800 font-bold no-underline">Biografía</a></li>
+    <li class="mx-4"><a href="#resenas" class="nav-link text-pink-800 font-bold no-underline">Reseñas</a></li>
+    <li class="mx-4"><a href="#galeria" class="nav-link text-pink-800 font-bold no-underline">Galería</a></li>
+    <li class="mx-4"><a href="#contacto" class="nav-link text-pink-800 font-bold no-underline">Contacto</a></li>
+</ul>
+<div class="text-center py-5 bg-pink-200 border-b-4 border-black">
+    <h1 class="text-4xl text-shadow-pink-500">
+        Mundo Musical
+    </h1>
+    <p class="text-sm">Bienvenidos al espacio de reseñas, bandas y artistas favoritos</p>
+</div>
+
+<!-- PERFIL -->
+<div class="container mx-auto w-11/12 mt-6 bg-pink-50 border-2 border-pink-400 p-2.5">
+    <div class="flex flex-col md:flex-row">
+        <div class="w-full md:w-1/3 text-center">
+            <!-- FOTO DEL ARTISTA -->
+            <img src="https://via.placeholder.com/200x200/ff33aa/ffffff?text=Foto+Artista"
+                 alt="Foto del artista"
+                 class="w-50 border-4 border-pink-400 rounded-lg mx-auto">
+
+            <h3 class="mt-4 text-pink-800">Artista del Momento</h3>
+            <p class="text-xs py-1.5">
+                AQUI_NOMBRE_ARTISTA
+            </p>
+        </div>
+
+        <div class="w-full md:w-2/3">
+            <!-- BIOGRAFÍA -->
+            <h2 id="biografia" class="text-pink-800 text-shadow-pink-300">Biografía</h2>
+
+            <p class="bg-pink-100 py-2.5 pl-2.5 border-l-4 border-pink-400 text-sm">
+                Artista del Momento
+                 AQUI_NOMBRE_ARTISTA
+                <br><br>
+                Ejemplo:AQUI_TEXTO_BIOGRAFIA
+                Ejemplo: Artista, discos destacados, 
+                    impacto cultural, giras, premios, etc.
+            </p>
+
+            <!-- LISTA DE CANCIONES DESTACADAS -->
+            <div class="bg-pink-100 py-2.5 pl-2.5 border-l-4 border-pink-400 mt-5">
+                <h3 class="text-pink-800">Canciones Destacadas</h3>
+                <ul class="list-none p-0">
+                    <li class="my-1"><a href="cancion de youtube" target="_blank" class="text-pink-600">Título del Álbum 1</a> (COMENTARIO)</li>
+                    <li class="my-1"><a href="cancion de youtube" target="_blank" class="text-pink-600">Título del Álbum 2</a> (COMENTARIO)</li>
+                    <li class="my-1"><a href="cancion de youtube" target="_blank" class="text-pink-600">Título del Álbum 3</a> (COMENTARIO)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- GALERÍA DE FOTOS -->
+<div id="galeria" class="container mx-auto w-11/12 my-8 text-center">
+    <h2 class="text-pink-800">Galería de Fotos</h2>
+    <div class="flex justify-center gap-2.5 my-5">
+        <img src="https://via.placeholder.com/150x150/ff33aa/ffffff?text=Concierto+1" alt="Concierto 1" class="w-37.5 h-37.5 border-2 border-pink-400 rounded-lg">
+        <img src="https://via.placeholder.com/150x150/ff33aa/ffffff?text=Portada+1" alt="Portada 1" class="w-37.5 h-37.5 border-2 border-pink-400 rounded-lg">
+        <img src="https://via.placeholder.com/150x150/ff33aa/ffffff?text=Artista+1" alt="Artista 1" class="w-37.5 h-37.5 border-2 border-pink-400 rounded-lg">
+    </div>
+</div>
+
+<!-- RESEÑAS -->
+<div id="resenas" class="container mx-auto w-11/12 my-8">
+
+    <h2 class="text-center bg-pink-300 py-2.5 border-2 border-pink-400">
+        Reseñas
+    </h2>
+
+    <!-- RESEÑA 1 -->
+    <div class="bg-pink-50 border-2 border-pink-400 py-4 px-4 my-6">
+
+        <h3 class="text-pink-800">Album 1</h3>
+
+        <img src="https://via.placeholder.com/250x250/ff33aa/ffffff?text=Album+1" 
+             class="w-62.5 float-left mr-4 mb-2.5 border-2 border-pink-400">
+
+        <p class="text-sm">
+            AQUI_RESEÑA_1
+        </p>
+
+        <div class="clear-both"></div>
+    </div>
+
+    <!-- RESEÑA 2 -->
+    <div class="bg-pink-50 border-2 border-pink-400 py-4 px-4 my-6">
+
+        <h3 class="text-pink-800">Album 2</h3>
+
+        <img src="https://via.placeholder.com/250x250/ff33aa/ffffff?text=Album+2" 
+             class="w-62.5 float-left mr-4 mb-2.5 border-2 border-pink-400">
+
+        <p class="text-sm">
+           AQUI_RESEÑA_2
+        </p>
+
+        <div class="clear-both"></div>
+    </div>
+
+    <!-- RESEÑA 3 -->
+    <div class="bg-pink-50 border-2 border-pink-400 py-4 px-4 my-6">
+
+        <h3 class="text-pink-800">Album 3</h3>
+
+        <img src="https://via.placeholder.com/250x250/ff33aa/ffffff?text=Album+3" 
+             class="w-62.5 float-left mr-4 mb-2.5 border-2 border-pink-400">
+
+        <p class="text-sm">
+            AQUI_RESEÑA_3
+        </p>
+
+        <div class="clear-both"></div>
+    </div>
+
+</div>
+<!-- FORMULARIO DE CONTACTO -->
+<div class="text-center py-5 bg-pink-200 border-t-4 border-black">
+    <h2 id="contacto" class="text-pink-800">Contacto</h2>
+
+    <div class="bg-pink-50 py-4 px-4 border-2 border-pink-400 mt-5 mx-auto w-11/12 md:w-1/2">
+        <form action="#" method="post" class="flex flex-col">
+            <input type="text" name="name" placeholder="Tu Nombre" required class="my-1 p-2 border border-pink-400">
+            <input type="email" name="email" placeholder="Tu Email" required class="my-1 p-2 border border-pink-400">
+            <textarea name="message" rows="4" placeholder="Sugerencias de artistas o reseñas..." required class="my-1 p-2 border border-pink-400"></textarea>
+            <button type="submit" class="bg-pink-400 text-white py-2.5 px-5 cursor-pointer hover:bg-pink-600">Enviar</button>
+        </form>
+    </div>
+    <p class="text-xs mt-5">© 0000–2025</p>
+</div>
+</body>
+</html>
